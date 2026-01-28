@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLAM | Premium Corporate Gifting</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e67e22;
+            --light: #f4f7f6;
+            --dark: #333;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; color: var(--dark); background: var(--light); }
+        header { background: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200') no-repeat center/cover; height: 60vh; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 20px; }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .container { width: 90%; max-width: 1200px; margin: 50px auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-content { padding: 20px; }
+        .btn { background: var(--accent); color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 10px; font-weight: bold; }
+        .btn-whatsapp { background: #25D366; }
+        footer { background: var(--primary); color: white; padding: 40px 5%; text-align: center; }
+        .contact-info { margin-top: 20px; font-size: 0.9rem; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">FLAM</div>
+    <nav>
+        <a href="mailto:flamqueries@gmail.com" style="text-decoration:none; color:var(--primary); font-weight:bold;">Email Us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Custom Corporate Gifting</h1>
+    <p>Premium T-Shirts, Mugs, and Accessories for your Brand</p>
+    <a href="#products" class="btn">View Catalog</a>
+</section>
+
+<div class="container" id="products">
+    <h2 style="text-align:center; margin-bottom: 40px;">Our Products</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=500" alt="T-Shirts">
+            <div class="card-content">
+                <h3>Custom T-Shirts</h3>
+                <p>Polyester & Cotton fabrics. Round neck and Collar styles available.</p>
+                <a href="https://wa.me/918310899658?text=I'm%20interested%20in%20custom%20T-shirts" class="btn btn-whatsapp">Inquire on WhatsApp</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fbed20?auto=format&fit=crop&w=500" alt="Mugs">
+            <div class="card-content">
+                <h3>Customized Mugs</h3>
+                <p>High-quality ceramic mugs with full-color sublimation printing.</p>
+                <a href="https://wa.me/918310899658?text=I'm%20interested%20in%20custom%20mugs" class="btn btn-whatsapp">Inquire on WhatsApp</a>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=500" alt="Caps">
+            <div class="card-content">
+                <h3>Branded Caps & Bottles</h3>
+                <p>Perfect for outdoor events and corporate joining kits.</p>
+                <a href="https://wa.me/918310899658?text=I'm%20interested%20in%20caps%20and%20bottles" class="btn btn-whatsapp">Inquire on WhatsApp</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <h3>Get In Touch</h3>
+    <p>Murugeshpalya, Bangalore</p>
+    <div class="contact-info">
+        Email: flamqueries@gmail.com<br>
+        Call: 8310899658 / 8792629348
+    </div>
+</footer>
+
+</body>
+</html>
